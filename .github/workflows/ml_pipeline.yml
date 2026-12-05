@@ -33,6 +33,7 @@ jobs:
 
       - name: Run tests
         env:
+          PYTHONPATH: ${{ github.workspace }}
           DATABASE_URL: postgresql://ckdci:ckdci@localhost:5432/ckdci
         run: |
           pytest -q
